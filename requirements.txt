@@ -4,11 +4,4 @@ numpy
 matplotlib
 seaborn
 torch
-torch.nn
-torch.optim
-sklearn.model_selection
-sklearn.preprocessing
-sklearn.neighbors
-sklearn.svm
-sklearn.naive_bayes
-sklearn.metrics
+scikit-learn
